@@ -1,0 +1,10 @@
+{
+  "components": {
+    "lr": 0.002,
+    "both": 0.003
+  },
+  "threads": 1,
+  "batch": 256,
+  "wd": 0.01,
+  "epochs": 4
+}

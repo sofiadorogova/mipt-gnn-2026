@@ -1,0 +1,31 @@
+{
+  "seed": 420,
+  "hidden": 256,
+  "conv1": {
+    "mean": 128,
+    "max": 64,
+    "add": 32
+  },
+  "conv2": {
+    "mean": 64,
+    "max": 16,
+    "add": 8
+  },
+  "dropout": 0.25,
+  "batch": 200,
+  "neighbors": [
+    -1,
+    -1
+  ],
+  "epochs": 4,
+  "lr": 0.01,
+  "weight_decay": 5e-05,
+  "smoothing": 0.001,
+  "clip": 1.0,
+  "milestones": [
+    10,
+    20,
+    40
+  ],
+  "gamma": 0.1
+}

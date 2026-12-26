@@ -1,0 +1,43 @@
+{
+  "means": {
+    "blocks": [
+      "raw",
+      "degree",
+      "means"
+    ],
+    "trees": 250,
+    "seeds": [
+      420,
+      402,
+      2026
+    ],
+    "threads": 4
+  },
+  "lgb": {
+    "blocks": [
+      "raw",
+      "degree",
+      "first",
+      "delta",
+      "second",
+      "edge_in",
+      "edge_out"
+    ],
+    "lgb": true,
+    "trees": 75,
+    "seeds": [
+      420
+    ],
+    "threads": 3
+  },
+  "raw": {
+    "blocks": [
+      "raw"
+    ],
+    "trees": 125,
+    "seeds": [
+      420
+    ],
+    "threads": 4
+  }
+}
